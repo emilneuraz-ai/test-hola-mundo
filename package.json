@@ -1,0 +1,13 @@
+{
+  "name": "test-hola-mundo",
+  "version": "1.0.0",
+  "description": "Proyecto de prueba - Hola Mundo con subdominio",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build needed'",
+    "start": "npx serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
